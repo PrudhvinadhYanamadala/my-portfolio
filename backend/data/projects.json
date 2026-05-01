@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "title": "E-Commerce Platform",
+        "description": "A modern JavaScript-based e-commerce application with dynamic product management and interactive user interface.",
+        "technologies": [
+            "JavaScript",
+            "HTML",
+            "CSS"
+        ],
+        "github": "https://github.com/PrudhvinadhYanamadala/ecommerce",
+        "link": "#"
+    },
+    {
+        "id": 2,
+        "title": "E-Commerce Website",
+        "description": "A fully functional e-commerce website showcasing product listings, shopping cart functionality, and responsive design for all devices.",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "github": "https://github.com/PrudhvinadhYanamadala/E-Commerce-website",
+        "link": "#"
+    },
+    {
+        "id": 3,
+        "title": "Front-End Final Project",
+        "description": "A comprehensive front-end project demonstrating HTML semantics, CSS styling, and interactive features developed as a final assessment.",
+        "technologies": [
+            "HTML5",
+            "CSS3",
+            "JavaScript"
+        ],
+        "github": "https://github.com/PrudhvinadhYanamadala/Front-End-Final-Project",
+        "link": "#"
+    }
+]
