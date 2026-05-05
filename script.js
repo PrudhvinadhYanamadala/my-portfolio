@@ -1,6 +1,40 @@
 // ==================== CONFIGURATION ====================
 const API_BASE_URL = 'http://localhost:5000/api';
 
+// ==================== MOBILE MENU TOGGLE ====================
+const menuToggle = document.querySelector('.menu-toggle');
+const navMenu = document.querySelector('.nav-menu');
+const navLinks = document.querySelectorAll('.nav-link');
+
+// Toggle menu on hamburger click
+if (menuToggle) {
+    menuToggle.addEventListener('click', function () {
+        menuToggle.classList.toggle('active');
+        navMenu.classList.toggle('active');
+    });
+}
+
+// Close menu when a link is clicked
+navLinks.forEach(link => {
+    link.addEventListener('click', function () {
+        if (menuToggle && menuToggle.classList.contains('active')) {
+            menuToggle.classList.remove('active');
+            navMenu.classList.remove('active');
+        }
+    });
+});
+
+// Close menu when clicking outside
+document.addEventListener('click', function (event) {
+    const isClickInsideNav = document.querySelector('.nav-container').contains(event.target);
+    const isClickInsideMenu = navMenu.contains(event.target);
+
+    if (!isClickInsideNav && !isClickInsideMenu && menuToggle && menuToggle.classList.contains('active')) {
+        menuToggle.classList.remove('active');
+        navMenu.classList.remove('active');
+    }
+});
+
 // ==================== SMOOTH SCROLLING ====================
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
